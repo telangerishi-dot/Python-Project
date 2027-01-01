@@ -1,0 +1,4 @@
+employee_id,name,department,days_worked,overtime_hours,attendance_pay,overtime_pay,final_salary
+EMP-1001,Arun,IT,20,5,40000.00,2500.00,42500.00
+EMP-1002,Priya,HR,22,10,33000.00,5000.00,38000.00
+EMP-1008,Pooja,HR,22,4,35000.00,2000.00,37000.00

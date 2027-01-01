@@ -1,0 +1,17 @@
+Row 4: EMP-1003: days worked cannot exceed 22
+Row 5: 1 validation error for Employee
+department
+  Input should be 'IT' or 'HR' [type=enum, input_value='Finance', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/enum
+Row 6: 1 validation error for Employee
+department
+  Input should be 'IT' or 'HR' [type=enum, input_value='Sales', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/enum
+Row 7: 1 validation error for Employee
+department
+  Input should be 'IT' or 'HR' [type=enum, input_value='Marketing', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/enum
+Row 8: 1 validation error for Employee
+department
+  Input should be 'IT' or 'HR' [type=enum, input_value='Operations', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/enum

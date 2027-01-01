@@ -1,0 +1,9 @@
+employee_id,name,department,monthly_salary,days_worked,overtime_hours
+EMP-1001,Arun,IT,44000,20,5
+EMP-1002,Priya,HR,33000,22,10
+EMP-1003,Rahul,IT,44000,23,5
+EMP-1004,Neha,Finance,38000,21,8
+EMP-1005,Amit,Sales,30000,18,12
+EMP-1006, Sneha,Marketing,36000,24,6
+EMP-1007,Vikram,Operations,42000,19,15
+EMP-1008,Pooja,HR,35000,22,4
